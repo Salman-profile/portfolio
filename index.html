@@ -110,6 +110,35 @@
             text-align: center;
             margin-top: 40px;
         }
+		
+		table {
+		width: auto; /* Ensures the table only takes up as much width as needed by its content */
+		table-layout: auto; /* Uses the automatic layout algorithm (usually the default) */
+		border-collapse: collapse; /* Optional: Makes borders collapse into a single border */
+		width: 70%;
+		margin: auto;
+		margin-bottom: 50px; /* Space below the table */
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  /* Style the links to fill the cell if desired (optional) */
+  td a {
+    display: block;
+    height: 100%;
+    width: 100%;
+    text-decoration: none; /* Removes default underline */
+    color: inherit; /* Inherits color from parent */
+  }
+  /* Add lots of space to demonstrate the 'jump' effect */
+  .section-spacer {
+    height: 800px; 
+  }
     </style>
 </head>
 
@@ -233,15 +262,73 @@
     <!-- ---------------- Projects ---------------- -->
     <section id="projects">
         <h2>Major Projects</h2>
+		
+		    <div class="card project">
+		
+		<table>
+		<thead>
+		  <tr>
+			<th style="text-align: center;">Sr. Number</th>
+			<th style="text-align: center;">Brief Description</th>
+			<th style="text-align: center;">Skills Used</th>
+			
+		  </tr>
+		</thead>
+		<tbody>
+		
+		  <tr>
+			<td style="text-align: center;">1</td>
+			<td><a href="#Project_1">Hourly KPI Comparison Dashboard</a></td>
+			<td>MS Excel, VBA</td>
+		  </tr>
+		  
+		  <tr>
+			<td style="text-align: center;">2</td>
+			<td><a href="#Project_2">MS Power-BI, City Dashboard</a></td>
+			<td>MS Power-BI </td>
+		  </tr>
+		  
+		  <tr>
+			<td style="text-align: center;">3</td>
+			<td><a href="#Project_3">MS Power BI, Weekly Traffic Dashboard</a></td>
+			<td>MS Power-BI </td>
+		  </tr>
+		  
+		  <tr>
+			<td style="text-align: center;">4</td>
+			<td><a href="#Project_4">Olist Data Analysis Study</a></td>
+			<td>SQL , MS Power-BI </td>
+		  </tr>
 
-        <div class="card project">
-            <h3>1 - MS Excel, Hourly KPI Comparison Dashboard</h3>
-            <p>Ms Excel Dashboard to compare over 500 KPIs by analyzing their patters. Classified KPIs into different categories as per their nature and data-types. It considers the skewness of KPIs using different statistical formulae like standard deviation and Inter quartile ranges ( percentiles) to handle seasonality. It is very useful dashboard which gives a quick summary of KPIs which are deviated from the recent trend and depicts the lines charts to visualize. The data manupulation and formatting was handled by VBA-Excel. </p>
-            <img src="Hourly_Dashboard.jpg" alt="Project Output">
+		  <tr>
+			<td style="text-align: center;">5</td>
+			<td><a href="#Project_5">EDA & Multiple Linear Regression</a></td>
+			<td>Python </td>
+		  </tr>
+
+		  <tr>
+			<td style="text-align: center;">6</td>
+			<td><a href="#Project_6">Sakila Rental DVD Analysis</a></td>
+			<td>SQL , Python </td>
+		  </tr>
+
+		  
+		</tbody>
+  </table>
+			
+			
+         
         </div>
 
-        <div class="card project">
-            <h3>2 - MS Power-BI, City Level KPIs Comparison Interactive Dashboard</h3>
+        <div id="Project_1" class="card project">
+            <h3> 1 - MS Excel, Hourly KPI Comparison Dashboard</h3>
+            <p>Ms Excel Dashboard to compare over 500 KPIs by analyzing their patters. Classified KPIs into different categories as per their nature and data-types. It considers the skewness of KPIs using different statistical formulae like standard deviation and Inter quartile ranges ( percentiles) to handle seasonality. It is very useful dashboard which gives a quick summary of KPIs which are deviated from the recent trend and depicts the lines charts to visualize. The data manupulation and formatting was handled by VBA-Excel. </p>
+            <img src="Hourly_Dashboard.jpg" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
+        </div>
+
+        <div id="Project_2" class="card project">
+            <h3> 2 - MS Power-BI, City Level KPIs Comparison Interactive Dashboard</h3>
             <p>The dashboard depicts the KPI summary on City Level, however it can drill down different services and network technologies like 2G, 3G , 4G using tool tips and interactive visuals.</p>
 			<p>Overall City Level Trend:</p>
             <img src="Power_Bi_City1.jpg" alt="Project Output">
@@ -250,18 +337,20 @@
 			<img src="Power_Bi_City2.jpg" alt="Project Output">
 			<p>Tool-tip with Focused City KPIs:</p>
 			<img src="Power_Bi_City3.jpg" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
         </div>
 		
-		<div class="card project">
-            <h3>3 - MS Power BI, Weekly Network Traffic Comparison Dashboard</h3>
+		<div id="Project_3" class="card project">
+            <h3> 3 - MS Power BI, Weekly Network Traffic Comparison Dashboard</h3>
             <p>Interactive Dashboard to compare the weekly traffic comparison for different aggregations and metrics.</p>
 			<p>Weekly Traffic Comparison for different Technologies:</p>
             <img src="Weekly_Traffic1.jpg" alt="Project Output">
 			<p>Weekly Traffic Split:</p>
 			<img src="Weekly_Traffic2.jpg" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
         </div>
 			
-		<div class="card project">
+		<div id="Project_4" class="card project">
             <h3>4 - SQL , Data Analysis Study with Power BI </h3>
             <p>SQL Data analysis study project conducted using Olist sales database to answer 10 Selected business queries. As per the SQL expertise the queries are categorized into Basic, Intermediate and Advance levels. Complete scrips and files are available on Github repository  <a href="https://github.com/Salman-profile/SQL_Olist_Sales_Analysis">https://github.com/Salman-profile/SQL_Olist_Sales_Analysis</a> </p>
 			<p>Olist Dabase Schema:</p>
@@ -272,28 +361,29 @@
 			<img src="SQL_Queries.jpg" alt="Project Output">
 			<p>SQL Script - The detailed script can be checked in Github:</p>
 			<p><a href="https://github.com/Salman-profile/SQL_Olist_Sales_Analysis">https://github.com/Salman-profile/SQL_Olist_Sales_Analysis</a></p>
-			
 			<img src="SQL_Script.jpg" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
         </div>
 	
-		<div class="card project">
+		<div id="Project_5" class="card project">
             <h3>5 - Python , EDA & Multiple Linear Regression</h3>
             <p>Linear Regression Model implemented on Manchester Properties dataset. The project included the exploratory data analysis (EDA) the feature selection and implementing the Multiple Linear Regression. Below is the Github repository link and Regression Model performance results</p>
             <p><a href="https://github.com/Salman-profile/Python_EDA_Linear_Regression">https://github.com/Salman-profile/Python_EDA_Linear_Regression</a></p>
 			<img src="Python_MLR_Manchester_Properties.jpg" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
         </div>
 
-		<div class="card project">
+		<div id="Project_6" class="card project">
             <h3>6 - SQL , Python Sakila Rental DVD Analysis</h3>
             <p>SQL data analysis performed on Sakila Rental DVD database. Python is used to interface Sqlite database file. SQL queries executed using pandas liabrary to fetch the data related to five queries. Below are the schema and python Visualization output. The project details are available in Github repository.
-			
 			<p><a href="https://github.com/Salman-profile/SQL_Python_Sakila_Film_Analysis">https://github.com/Salman-profile/SQL_Python_Sakila_Film_Analysis</a></p>
 			<p> Sakila DB Schema </p>
 			<img src="Schema.png" alt="Project Output">
 			<p> Python Visualizations for corresponding questions </p>
 			<img src="Sakila_DVD_Store_Visualization.JPG" alt="Project Output">
+			<p><a href="#projects">Back to Top</a></p>
         </div>
-
+			
 
     </section>
 
@@ -304,6 +394,7 @@
             <p><strong>Email:</strong> thesalmanrana@gmail.com</p>
             <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/thesalman/</p>
             <p><strong>GitHub:</strong> https://github.com/Salman-profile</p>
+			
         </div>
     </section>
 
